@@ -1,0 +1,155 @@
+:root {
+  /* Brand Palette - Extracted from Design */
+  --color-primary: #4a2c2a;
+  /* Deep Maroon/Brown */
+  --color-primary-dark: #361f1e;
+  --color-secondary: #e5e5e5;
+  /* Light Grey (Right side of login) */
+  --color-accent: #6d423f;
+  /* Lighter brown for buttons/highlights */
+
+  /* Backgrounds */
+  --bg-body: #4a2c2a;
+  /* Main page background */
+  --bg-card: #ffffff;
+  --bg-input: #ffffff;
+
+  /* Text */
+  --text-on-dark: #ffffff;
+  --text-on-light: #4a2c2a;
+  --text-muted-dark: #d1b3b1;
+  --text-muted-light: #666666;
+
+  /* Spacing & Layout */
+  --container-width: 1200px;
+  --header-height: 80px;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Merriweather', 'Georgia', serif;
+  /* For "KUChronicles." */
+
+  /* Animation */
+  --transition-fast: 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-body);
+  color: var(--text-on-dark);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+  line-height: 1.2;
+  font-weight: 700;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Utilities */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.text-dark {
+  color: var(--text-on-light);
+}
+
+.bg-light {
+  background-color: var(--color-secondary);
+}
+
+/* Form Elements */
+.input-field {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  border: none;
+  background: var(--bg-input);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-on-light);
+  outline: none;
+}
+
+.input-field:focus {
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #553331;
+}
+
+.btn-white {
+  background-color: white;
+  color: var(--color-primary);
+}
+
+.btn-white:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+}
